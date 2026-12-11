@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Offy: your music, on your machine</title>
+    <meta name="description" content="Offy plays the MP3s you already own. No account, no subscription, nothing to upload. Download it for Windows, Linux or Android, or play in your browser." />
+    <meta name="theme-color" content="#133F40" />
+    <link rel="icon" type="image/svg+xml" href="app/assets/app-icon-Cm9FORto.svg" />
+    <link rel="preload" href="fonts/big-shoulders-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script src="squircle.js" defer></script>
+    <script src="home.js" defer></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="./" aria-label="Offy home">
+        <span class="brand-icon sq" data-r="10"><img src="app/assets/app-icon-Cm9FORto.svg" alt="" width="40" height="40" /></span>
+        <span class="brand-name">Offy</span>
+      </a>
+      <nav class="top-nav" aria-label="Main">
+        <a class="btn btn-quiet btn-sm sq" data-r="17" href="app/">Web player</a>
+        <a class="btn btn-sun btn-sm sq" data-r="17" href="#download">Download</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <h1 class="title">
+            <span class="line"><span>Your music,</span></span>
+            <span class="line"><span>on your</span></span>
+            <span class="line"><span>machine.</span></span>
+          </h1>
+          <p class="lede">Offy plays the MP3s you already own. No account, no subscription, nothing to upload.</p>
+          <div class="actions">
+            <a id="primary" class="btn btn-sun btn-lg sq" data-r="26" href="#download">Download</a>
+            <a class="btn btn-quiet btn-lg sq" data-r="26" href="app/">Play in your browser</a>
+          </div>
+          <p class="fine" id="fine">Free. Version 0.2.2.</p>
+        </div>
+
+        <div class="ep" id="ep">
+          <button class="cover sq" id="cover" type="button" data-radius="0.2" aria-label="Play Window Seat">
+            <img id="cover-img" src="ep/window-seat.webp" alt="Cover of Window Seat: a low sun over a ridge and a teal sea" width="760" height="760" />
+          </button>
+          <div class="ep-head">
+            <h2>Pocket Atlas</h2>
+            <p>Three instrumentals that come with Offy. Press a cover or a title to listen.</p>
+          </div>
+          <ol class="tracks" id="tracks"></ol>
+        </div>
+      </section>
+
+      <section class="get" id="download" aria-labelledby="get-title">
+        <div class="get-head">
+          <h2 id="get-title" class="section-title">Get Offy</h2>
+          <p class="get-note">Version 0.2.2. Free, with no account to make.</p>
+        </div>
+        <div class="panels">
+          <article class="panel sq" data-r="44" data-os="windows">
+            <h3>Windows</h3>
+            <p class="panel-file">Offy-Setup.exe, 11.4 MB</p>
+            <p class="panel-text">For Windows 10 and 11. Open the installer and follow the steps.</p>
+            <a class="btn btn-sun sq" data-r="22" href="https://github.com/SauloHS/offy/releases/download/wa0.2.2/Offy-Setup.exe">Download .exe</a>
+          </article>
+          <article class="panel sq" data-r="44" data-os="linux">
+            <h3>Linux</h3>
+            <p class="panel-file">offy_0.2.2_amd64.deb, 10.1 MB</p>
+            <p class="panel-text">For Ubuntu and other Debian-based systems. Install it with:</p>
+            <code class="cmd sq" data-r="16">sudo apt install ./offy_0.2.2_amd64.deb</code>
+            <a class="btn btn-sun sq" data-r="22" href="https://github.com/SauloHS/offy/releases/download/wa0.2.2/offy_0.2.2_amd64.deb">Download .deb</a>
+          </article>
+          <article class="panel sq" data-r="44" data-os="android">
+            <h3>Android</h3>
+            <p class="panel-file">Offy.apk, 17.2 MB</p>
+            <p class="panel-text">Open the file on your phone. If asked, allow installs from your browser.</p>
+            <a class="btn btn-sun sq" data-r="22" href="https://github.com/SauloHS/offy/releases/download/wa0.2.2/Offy.apk">Download .apk</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="does" aria-labelledby="does-title">
+        <h2 id="does-title" class="section-title">What it does</h2>
+        <div class="does-grid">
+          <div class="does-item">
+            <h3>Plays your own files</h3>
+            <p>Add MP3s from your computer. Titles, artists and covers are read from the files, and your library stays on your device.</p>
+          </div>
+          <div class="does-item">
+            <h3>Lyrics that follow the song</h3>
+            <p>Synced lyrics come from LRCLIB, or you can load your own .lrc file for any track.</p>
+          </div>
+          <div class="does-item">
+            <h3>Free music from Jamendo</h3>
+            <p>Search Creative Commons tracks and stream them. Save the ones their artists let you download. You need a free Jamendo client ID.</p>
+          </div>
+          <div class="does-item">
+            <h3>Backups in one zip</h3>
+            <p>Export songs, playlists and artists to a single file, then import it into Offy on any device.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="try" aria-labelledby="try-title">
+        <div class="try-card sq" data-r="56">
+          <div class="try-copy">
+            <h2 id="try-title">Try it without installing</h2>
+            <p>The web player is the same Offy. Your library stays inside this browser, and you can export a backup to move it into the apps.</p>
+          </div>
+          <a class="btn btn-sun btn-lg sq" data-r="26" href="app/">Open the web player</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>Made by Saulo. Lyrics from <a href="https://lrclib.net">LRCLIB</a>, free music from <a href="https://www.jamendo.com">Jamendo</a>.</p>
+      <p><a href="https://github.com/SauloHS/offy">Source on GitHub</a></p>
+    </footer>
+  </body>
+</html>
