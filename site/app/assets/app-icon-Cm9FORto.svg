@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Offy</title>
+  <rect id="tile" width="128" height="128" rx="29" fill="#B6F784"/>
+  <g id="record-sleeve">
+    <path id="vinyl" d="M32.1 88.6a40 40 0 1 1 64.57-43.05Z" fill="#12352D"/>
+    <path id="groove" d="M29 56a30 30 0 0 1 20-25" fill="none" stroke="#75AE76" stroke-width="4" stroke-linecap="round"/>
+    <path id="label" d="M56.58 72.28a13.5 13.5 0 1 1 15.61-10.41Z" fill="#F2F8CC"/>
+    <circle id="spindle" cx="59" cy="59" r="4.2" fill="#12352D"/>
+    <path id="sleeve" d="m26 101 77-51.33q2-1.34 2 1.33v43c0 7.2-4.8 12-12 12H38c-5 0-9.3-1.8-12-5Z" fill="#12352D"/>
+  </g>
+</svg>
